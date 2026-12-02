@@ -520,13 +520,19 @@ Material You:
   md-list-item-hover-state-layer-opacity: 0.08
   md-list-item-pressed-state-layer-opacity: 0.1
 
-  # Header
+  # Header and footer
   app-header-background-color: var(--md-sys-color-surface)
   app-header-text-color: var(--md-sys-color-on-surface)
+  app-header-selection-bar-color: var(--md-sys-color-primary)
   app-header-edit-text-color: var(--md-sys-color-on-surface-variant)
+  app-header-edit-background-color: var(--md-sys-color-surface-container)
   app-header-border-bottom: none
   margin-title-ltr: 0
   margin-title-rtl: 0
+  header-height: 64px
+  footer-height: 64px
+  mdc-top-app-bar-fixed-box-shadow: none
+  navbar-background: var(--md-sys-color-surface-container)
 
   # Dialogs
   ha-dialog-surface-background: var(--md-sys-color-surface-container-high)
@@ -735,14 +741,6 @@ Material You:
   ha-color-border-neutral-quiet: var(--md-sys-color-outline-variant)
   ha-color-border-neutral-normal: var(--md-sys-color-outline-variant)
   ha-color-border-neutral-loud: var(--md-sys-color-outline-variant)
-
-  # Toolbar
-  header-height: 64px
-  footer-height: 64px
-  mdc-top-app-bar-fixed-box-shadow: none
-  app-header-edit-background-color: var(--md-sys-color-surface-container)
-  app-header-selection-bar-color: none
-  navbar-background: var(--md-sys-color-surface-container)
 
   # Font
   font-family: '"Google Sans Flex", Figtree, "Roboto Flex", Roboto, Noto, sans-serif'
