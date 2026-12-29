@@ -4,6 +4,8 @@
 	"description": "A Material You and Google Home app influenced theme for Home Assistant",
 	"scripts": {
 		"build": "node --no-warnings ./githooks/pre-commit.js",
+		"deploy": "scp -r ./themes/. root@homeassistant.local:/config/themes/material_you",
+		"build:deploy": "npm run build && npm run deploy",
 		"test": "echo \"Error: no test specified\" && exit 1",
 		"setup": "git config --add core.hooksPath githooks && chmod +x githooks/pre-commit && npm i"
 	},
