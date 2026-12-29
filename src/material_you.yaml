@@ -89,7 +89,7 @@ Material You:
   md-sys-shape-corner-extra-small-top: 4px 4px 0 0
   md-sys-shape-corner-extra-small: 4px
 
-  md-sys-shape-corner-none: 0
+  md-sys-shape-corner-none: 0px
 
   # Typography - font-weight, font-size, letter-spacing, line-height
   md-ref-typeface-weight-regular: 400
@@ -108,56 +108,56 @@ Material You:
   md-sys-typescale-display-medium-weight: var(--md-ref-typeface-weight-regular)
   md-sys-typescale-display-medium-size: 45px
   md-sys-typescale-display-medium-line-height: 52px
-  md-sys-typescale-display-medium-tracking: 0
+  md-sys-typescale-display-medium-tracking: 0px
   md-sys-typescale-emphasized-display-medium-weight: var(--md-ref-typeface-weight-medium)
   md-sys-typescale-emphasized-display-medium-size: 45px
   md-sys-typescale-emphasized-display-medium-line-height: 52px
-  md-sys-typescale-emphasized-display-medium-tracking: 0
+  md-sys-typescale-emphasized-display-medium-tracking: 0px
 
   md-sys-typescale-display-small-weight: var(--md-ref-typeface-weight-regular)
   md-sys-typescale-display-small-size: 36px
   md-sys-typescale-display-small-line-height: 44px
-  md-sys-typescale-display-small-tracking: 0
+  md-sys-typescale-display-small-tracking: 0px
   md-sys-typescale-emphasized-display-small-weight: var(--md-ref-typeface-weight-medium)
   md-sys-typescale-emphasized-display-small-size: 36px
   md-sys-typescale-emphasized-display-small-line-height: 44px
-  md-sys-typescale-emphasized-display-small-tracking: 0
+  md-sys-typescale-emphasized-display-small-tracking: 0px
 
   md-sys-typescale-headline-large-weight: var(--md-ref-typeface-weight-regular)
   md-sys-typescale-headline-large-size: 32px
   md-sys-typescale-headline-large-line-height: 40px
-  md-sys-typescale-headline-large-tracking: 0
+  md-sys-typescale-headline-large-tracking: 0px
   md-sys-typescale-emphasized-headline-large-weight: var(--md-ref-typeface-weight-medium)
   md-sys-typescale-emphasized-headline-large-size: 32px
   md-sys-typescale-emphasized-headline-large-line-height: 40px
-  md-sys-typescale-emphasized-headline-large-tracking: 0
+  md-sys-typescale-emphasized-headline-large-tracking: 0px
 
   md-sys-typescale-headline-medium-weight: var(--md-ref-typeface-weight-regular)
   md-sys-typescale-headline-medium-size: 28px
   md-sys-typescale-headline-medium-line-height: 36px
-  md-sys-typescale-headline-medium-tracking: 0
+  md-sys-typescale-headline-medium-tracking: 0px
   md-sys-typescale-emphasized-headline-medium-weight: var(--md-ref-typeface-weight-medium)
   md-sys-typescale-emphasized-headline-medium-size: 28px
   md-sys-typescale-emphasized-headline-medium-line-height: 36px
-  md-sys-typescale-emphasized-headline-medium-tracking: 0
+  md-sys-typescale-emphasized-headline-medium-tracking: 0px
 
   md-sys-typescale-headline-small-weight: var(--md-ref-typeface-weight-regular)
   md-sys-typescale-headline-small-size: 24px
   md-sys-typescale-headline-small-line-height: 32px
-  md-sys-typescale-headline-small-tracking: 0
+  md-sys-typescale-headline-small-tracking: 0px
   md-sys-typescale-emphasized-headline-small-weight: var(--md-ref-typeface-weight-medium)
   md-sys-typescale-emphasized-headline-small-size: 24px
   md-sys-typescale-emphasized-headline-small-line-height: 32px
-  md-sys-typescale-emphasized-headline-small-tracking: 0
+  md-sys-typescale-emphasized-headline-small-tracking: 0px
 
   md-sys-typescale-title-large-weight: var(--md-ref-typeface-weight-regular)
   md-sys-typescale-title-large-size: 22px
   md-sys-typescale-title-large-line-height: 28px
-  md-sys-typescale-title-large-tracking: 0
+  md-sys-typescale-title-large-tracking: 0px
   md-sys-typescale-emphasized-title-large-weight: var(--md-ref-typeface-weight-medium)
   md-sys-typescale-emphasized-title-large-size: 22px
   md-sys-typescale-emphasized-title-large-line-height: 28px
-  md-sys-typescale-emphasized-title-large-tracking: 0
+  md-sys-typescale-emphasized-title-large-tracking: 0px
 
   md-sys-typescale-title-medium-weight: var(--md-ref-typeface-weight-medium)
   md-sys-typescale-title-medium-size: 16px
@@ -527,8 +527,8 @@ Material You:
   app-header-edit-text-color: var(--md-sys-color-on-surface-variant)
   app-header-edit-background-color: var(--md-sys-color-surface-container)
   app-header-border-bottom: none
-  margin-title-ltr: 0
-  margin-title-rtl: 0
+  margin-title-ltr: 0px
+  margin-title-rtl: 0px
   header-height: 64px
   footer-height: 64px
   mdc-top-app-bar-fixed-box-shadow: none
